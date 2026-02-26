@@ -1,16 +1,47 @@
-# React + Vite
+# Todo-app — Менеджер задач
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+**Сайт доступен по адресу:**  
+[https://kristina-wqd.github.io/todo-app/](https://kristina-wqd.github.io/todo-app/)
 
-Currently, two official plugins are available:
+## О проекте
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Babel](https://babeljs.io/) (or [oxc](https://oxc.rs) when used in [rolldown-vite](https://vite.dev/guide/rolldown)) for Fast Refresh
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/) for Fast Refresh
+**Тема:** Веб-приложение для управления задачами  
+**Тип проекта:** React-приложение  
+**Библиотека:** React.js  
+**Автор:** Ильясова Кристина
 
-## React Compiler
+## Структура приложения
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+- **Шапка** — заголовок и кнопка переключения темы
+- **Форма добавления** — поле ввода и кнопка "Добавить"
+- **Фильтры** — кнопки "Все / Активные / Выполненные" и счетчик задач
+- **Список задач** — отображение всех задач с чекбоксами и кнопками удаления
+- **Футер** — кнопка "Очистить всё" для сброса списка
 
-## Expanding the ESLint configuration
+## Реализованный функционал
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
+- **Добавление задач** — форма ввода с валидацией пустых значений
+- **Отметка о выполнении** — переключение статуса через чекбокс
+- **Редактирование задач** — двойной клик по тексту задачи
+- **Удаление задач** — индивидуальная кнопка для каждой задачи
+- **Фильтрация** — отображение всех/активных/выполненных задач
+- **Счетчик задач** — отображение количества невыполненных задач
+- **Переключение темы** — светлая и темная тема оформления
+- **Сохранение данных** — автоматическое сохранение в localStorage
+- **Сброс всех задач** — кнопка для полной очистки списка
+
+## Технологии
+
+- **React** (хуки: useState, useEffect)
+- **Vite** (сборщик проекта)
+- **CSS-in-JS** (инлайн-стили)
+- **localStorage** (хранение данных)
+- **GitHub Pages** (хостинг)
+
+## Адаптивность
+
+Приложение полностью адаптировано для:
+
+- Мобильных телефонов
+- Планшетов
+- Десктопов
